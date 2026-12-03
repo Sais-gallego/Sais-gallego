@@ -1,7 +1,7 @@
 <div align="center">
 
 <a href="https://github.com/Sais-gallego">
-  <img src="./assets/hero-banner.svg" alt="Sergio Andrés Ipuz Saavedra — Software Engineer, AI & Cybersecurity" width="100%" />
+  <img src="./assets/hero-banner.svg?v=2" alt="Sergio Andrés Ipuz Saavedra — Software Engineer, AI & Cybersecurity" width="100%" />
 </a>
 
 <br/><br/>
@@ -20,7 +20,7 @@
 Software Engineer & AI Code Evaluator focused on **backend microservices**, **cloud-native DevSecOps**, **computer vision**, and **defensive cybersecurity**. Experienced in designing deterministic APIs, auditing Kubernetes clusters, building real-time threat detection tools, and benchmarking frontier LLMs on code correctness, OWASP security, and algorithmic complexity.
 
 <div align="center">
-  <img src="./assets/engineering-snapshot.svg" alt="GitHub Snapshot and Engineering Focus" width="100%" />
+  <img src="./assets/engineering-snapshot.svg?v=2" alt="GitHub Snapshot and Engineering Focus" width="100%" />
 </div>
 
 ---
