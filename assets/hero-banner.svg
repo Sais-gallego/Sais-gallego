@@ -1,0 +1,94 @@
+<svg width="900" height="230" viewBox="0 0 900 230" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Sergio Andrés Ipuz Saavedra - Software Engineer, AI and Cybersecurity">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="900" y2="230" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#090D16" />
+      <stop offset="55%" stop-color="#0F172A" />
+      <stop offset="100%" stop-color="#172554" />
+    </linearGradient>
+    <radialGradient id="glowCyan" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(760 95) rotate(135) scale(260 190)">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.22" />
+      <stop offset="60%" stop-color="#6366F1" stop-opacity="0.08" />
+      <stop offset="100%" stop-color="#0F172A" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="glowEmerald" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(120 205) rotate(15) scale(240 120)">
+      <stop offset="0%" stop-color="#34D399" stop-opacity="0.10" />
+      <stop offset="100%" stop-color="#090D16" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="accentLine" x1="44" y1="0" x2="380" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" />
+      <stop offset="50%" stop-color="#818CF8" />
+      <stop offset="100%" stop-color="#34D399" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="shieldStroke" x1="690" y1="44" x2="835" y2="186" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" />
+      <stop offset="50%" stop-color="#818CF8" />
+      <stop offset="100%" stop-color="#34D399" />
+    </linearGradient>
+    <pattern id="dotGrid" x="0" y="0" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#94A3B8" fill-opacity="0.14" />
+    </pattern>
+  </defs>
+
+  <!-- Card Background -->
+  <rect width="900" height="230" rx="16" fill="url(#bgGrad)" />
+  <rect width="900" height="230" rx="16" fill="url(#dotGrid)" />
+  <rect width="900" height="230" rx="16" fill="url(#glowCyan)" />
+  <rect width="900" height="230" rx="16" fill="url(#glowEmerald)" />
+  <rect x="0.75" y="0.75" width="898.5" height="228.5" rx="15.25" stroke="#1E293B" stroke-width="1.5" />
+
+  <!-- Top Status Pill -->
+  <rect x="44" y="30" width="338" height="26" rx="13" fill="#0F172A" fill-opacity="0.85" stroke="#1E293B" stroke-width="1" />
+  <circle cx="60" cy="43" r="4" fill="#34D399">
+    <animate attributeName="opacity" values="1;0.35;1" dur="2.2s" repeatCount="indefinite" />
+  </circle>
+  <text x="72" y="47" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="600" letter-spacing="0.4">
+    OPEN TO REMOTE ROLES · NEIVA, COLOMBIA (UTC-5)
+  </text>
+
+  <!-- Main Name & Role -->
+  <text x="44" y="96" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="31" font-weight="800" letter-spacing="-0.4">
+    Sergio Andrés Ipuz Saavedra
+  </text>
+  <text x="44" y="126" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="500">
+    <tspan fill="#38BDF8" font-weight="600">Software Engineer</tspan>
+    <tspan fill="#475569">  ·  </tspan>
+    <tspan fill="#E2E8F0">AI &amp; Computer Vision</tspan>
+    <tspan fill="#475569">  ·  </tspan>
+    <tspan fill="#E2E8F0">DevSecOps &amp; Cybersecurity</tspan>
+  </text>
+
+  <!-- Accent Divider -->
+  <rect x="44" y="143" width="340" height="2" rx="1" fill="url(#accentLine)" />
+
+  <!-- Specialty Chips -->
+  <rect x="44" y="162" width="182" height="30" rx="8" fill="#1E293B" fill-opacity="0.65" stroke="#334155" stroke-width="1" />
+  <text x="135" y="181" text-anchor="middle" fill="#E2E8F0" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="600">
+    Go · Python · TypeScript
+  </text>
+
+  <rect x="236" y="162" width="194" height="30" rx="8" fill="#1E293B" fill-opacity="0.65" stroke="#334155" stroke-width="1" />
+  <text x="333" y="181" text-anchor="middle" fill="#E2E8F0" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="600">
+    Docker · K8s · ArgoCD
+  </text>
+
+  <rect x="440" y="162" width="194" height="30" rx="8" fill="#1E293B" fill-opacity="0.65" stroke="#334155" stroke-width="1" />
+  <text x="537" y="181" text-anchor="middle" fill="#E2E8F0" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="600">
+    SIEM · OWASP · LLM Eval
+  </text>
+
+  <!-- Right-side Minimalist Vector Emblem (Security Shield + Terminal + Nodes) -->
+  <g transform="translate(692, 38)">
+    <!-- Outer Hexagon / Orbit Ring -->
+    <circle cx="82" cy="77" r="68" stroke="#1E293B" stroke-width="1.2" stroke-dasharray="4 4" />
+    <circle cx="82" cy="77" r="52" fill="#0B1120" fill-opacity="0.7" stroke="url(#shieldStroke)" stroke-width="1.5" stroke-opacity="0.7" />
+    <!-- Shield Contour -->
+    <path d="M82 37 L116 50 V78 C116 100 101 117 82 124 C63 117 48 100 48 78 V50 L82 37 Z" fill="#0F172A" stroke="url(#shieldStroke)" stroke-width="2" stroke-linejoin="round" />
+    <!-- Code / Terminal Prompt Inside Shield -->
+    <path d="M68 72 L76 79 L68 86" stroke="#38BDF8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+    <line x1="81" y1="86" x2="96" y2="86" stroke="#34D399" stroke-width="2.5" stroke-linecap="round" />
+    <!-- Orbiting Constellation Nodes -->
+    <circle cx="82" cy="9" r="3.5" fill="#38BDF8" />
+    <circle cx="148" cy="92" r="3.5" fill="#818CF8" />
+    <circle cx="22" cy="108" r="3.5" fill="#34D399" />
+  </g>
+</svg>
